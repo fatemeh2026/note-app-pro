@@ -1,0 +1,7 @@
+Flask
+Flask-SQLAlchemy
+Flask-JWT-Extended
+python-dotenv
+email-validator
+Werkzeug
+Flask-Migrate
