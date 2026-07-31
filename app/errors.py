@@ -34,3 +34,9 @@ def register_error_hanler(app):
         return jsonify({
             "error": "Internal server error"
         }), 500
+
+    @app.errorhandler(413)
+    def handle_large_file(error):
+        return jsonify({
+            "error": "file is too large"
+        }), 413

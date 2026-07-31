@@ -64,6 +64,9 @@ class Note(db.Model):
         default=datetime.utcnow,
         onupdate=datetime.utcnow
     )
+    image=db.Column(
+        db.String(255)
+    )
     user_id=db.Column(
         db.Integer,
         db.ForeignKey("user.id")

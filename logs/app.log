@@ -54,3 +54,8 @@
 2026-07-21 02:26:34,178 - INFO - Note deleted. note id1, user id1
 2026-07-21 02:28:01,354 - INFO - Note created. note id 1, user id 1
 2026-07-21 02:29:46,773 - INFO - Note updated. note id 1, user id 1
+2026-07-31 16:09:09,564 - INFO - User faeghe@test.com logged in 
+2026-07-31 16:30:29,321 - INFO - User faeghe@test.com logged in 
+2026-07-31 18:02:25,200 - INFO - User faeghe@test.com logged in 
+2026-07-31 19:45:10,751 - INFO - User faeghe@test.com logged in 
+2026-07-31 19:45:48,959 - INFO - User faeghe@test.com logged in 

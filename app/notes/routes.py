@@ -3,28 +3,38 @@ from flask_jwt_extended import get_jwt_identity,jwt_required
 from app.models import Note
 from app.extensions import db
 from app.notes import notes_bp
-from app.notes.validators import validater_note
+from app.notes.validators import validater_note, allow_file
 from app.notes.decorators import note_owner_required
 from flask import current_app
+from werkzeug.utils import secure_filename
+import os
 
 @notes_bp.route("/", methods=['POST'])
 @jwt_required()
 def create_note():
      user_id=int(get_jwt_identity())
 
-     data=request.get_json()
+     title=request.form.get("title")
+     content=request.form.get("content")
 
-     error=validater_note(data)
+     error=validater_note(title, content)
      if error:
           return jsonify({"error": error})
 
 
-     title=data.get("title")
-     content=data.get("content")
+     file= request.files.get("image")
+     filename=None
+
+     if file and allow_file(filename):
+          filename= secure_filename(file.filename)
+     
+     file.save(os.path.join(current_app.config["UPLOAD_FOLDER", filename]))
+     
 
      note=Note(
           title=title,
           content=content, 
+          image=filename,
           user_id=user_id
      )
      db.session.add(note)
@@ -42,10 +52,29 @@ def get_notes():
 
      user_id=int(get_jwt_identity())
 
-     notes=Note.query.filter_by(user_id=user_id).all()
+     title=request.args.get("title")
+
+     query= Note.query.filter_by(user_id=user_id)
+
+     if title:
+          query=query.filter(Note.title.ilike(f"%{title}%"))
+
+
+     query= query.order_by(Note.created_at.desc())
+
+
+
+
+     page= request.args.get("page", 1, type=int)
+     per_page=request.args.get("per_page", 10 , type=int)
+
+     notes=Note.query.filter_by(user_id=user_id).paginate(
+          page=page,
+          per_page=per_page
+     )
      result=[]
 
-     for note in notes:
+     for note in notes.items:
           result.append({
                "id": note.id,
                "title": note.title,
@@ -55,7 +84,11 @@ def get_notes():
           })
           
 
-     return jsonify(result), 200
+     return jsonify({
+          "page": notes.page,
+          "pages": notes.pages,
+          "total": notes.total,
+          "notes":result}), 200
 
 
 @notes_bp.route("/<int:note_id>", methods=['GET'])

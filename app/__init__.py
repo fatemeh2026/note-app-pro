@@ -10,6 +10,7 @@ def create_app():
     app= Flask(__name__)
 
     app.config.from_object(Config)
+    app.config["UPLOAD_FOLDER"]= "uploads"
 
     handler = set_logger()
     app.logger.addHandler(handler)
