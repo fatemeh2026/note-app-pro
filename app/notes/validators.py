@@ -15,6 +15,6 @@ ALLOW_EXTENSIONS={"png", "jpg", "jpeg", "webp", "pdf"}
 def allow_file(filename):
     return (
         "." in filename
-        and filename.rstrip(".", 1)
+        and filename.rsplit(".", 1)
         [1].lower() in ALLOW_EXTENSIONS
     )

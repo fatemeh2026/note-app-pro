@@ -1,5 +1,6 @@
 from flask import jsonify
 from werkzeug.exceptions import HTTPException
+from sqlalchemy.exc import IntegrityError
 
 
 def register_error_hanler(app):
@@ -40,3 +41,9 @@ def register_error_hanler(app):
         return jsonify({
             "error": "file is too large"
         }), 413
+
+    @app.errorhandler(409)
+    def handler_integrity_error(error):
+        return jsonify({
+            "error":"Email already exists"
+        }), 409

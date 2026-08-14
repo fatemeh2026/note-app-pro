@@ -11,10 +11,11 @@ def permission_required(permission):
 
             user_id=int(get_jwt_identity())
 
-            user=User.query.get(user_id=user_id)
+            user=User.query.get(user_id)
 
             if not permission in PERMISSION.get(user.role, []):
                 return jsonify ({"error":"permission denied"}), 403
             return func(*args, **kwargs)
             
         return wrapper
+    return decorater

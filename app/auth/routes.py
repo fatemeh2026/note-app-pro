@@ -13,7 +13,8 @@ def register():
 
     error=validater_register(data)
     if error:
-        return jsonify({"error": error})
+        message, status_code= error
+        return {"error": message}, status_code
     
 
     username=data.get("username")
@@ -38,13 +39,13 @@ def register():
 
 @auth_bp.route("/login", methods=['POST'])
 def login():
-    print("ioioioioi")
 
     data= request.get_json()
 
     error=validater_login(data)
     if error:
-        return jsonify({"error": error})
+        message, status_code= error
+        return {"error": message}, status_code
 
     email=data.get("email")
     password=data.get("password")

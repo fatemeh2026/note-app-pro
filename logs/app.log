@@ -1,61 +1,109 @@
-2026-07-21 00:58:25,334 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:5000
-2026-07-21 00:58:25,334 - INFO - [33mPress CTRL+C to quit[0m
-2026-07-21 00:58:25,335 - INFO -  * Restarting with stat
-2026-07-21 00:58:25,937 - WARNING -  * Debugger is active!
-2026-07-21 00:58:25,939 - INFO -  * Debugger PIN: 101-266-842
-2026-07-21 01:01:36,030 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:5000
-2026-07-21 01:01:36,030 - INFO - [33mPress CTRL+C to quit[0m
-2026-07-21 01:01:36,031 - INFO -  * Restarting with stat
-2026-07-21 01:01:36,606 - WARNING -  * Debugger is active!
-2026-07-21 01:01:36,608 - INFO -  * Debugger PIN: 101-266-842
-2026-07-21 01:02:48,171 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:5000
-2026-07-21 01:02:48,171 - INFO - [33mPress CTRL+C to quit[0m
-2026-07-21 01:02:48,172 - INFO -  * Restarting with stat
-2026-07-21 01:02:48,735 - WARNING -  * Debugger is active!
-2026-07-21 01:02:48,736 - INFO -  * Debugger PIN: 101-266-842
-2026-07-21 01:03:10,616 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:5000
-2026-07-21 01:03:10,616 - INFO - [33mPress CTRL+C to quit[0m
-2026-07-21 01:03:10,617 - INFO -  * Restarting with stat
-2026-07-21 01:03:11,169 - WARNING -  * Debugger is active!
-2026-07-21 01:03:11,170 - INFO -  * Debugger PIN: 101-266-842
-2026-07-21 01:06:59,834 - INFO -  * Detected change in 'C:\\project1\\flask_api_note_app\\run.py', reloading
-2026-07-21 01:06:59,894 - INFO -  * Restarting with stat
-2026-07-21 01:07:00,707 - WARNING -  * Debugger is active!
-2026-07-21 01:07:00,708 - INFO -  * Debugger PIN: 101-266-842
-2026-07-21 01:07:18,122 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:5000
-2026-07-21 01:07:18,122 - INFO - [33mPress CTRL+C to quit[0m
-2026-07-21 01:07:18,123 - INFO -  * Restarting with stat
-2026-07-21 01:07:18,683 - WARNING -  * Debugger is active!
-2026-07-21 01:07:18,684 - INFO -  * Debugger PIN: 101-266-842
-2026-07-21 01:08:59,163 - INFO -  * Detected change in 'C:\\project1\\flask_api_note_app\\run.py', reloading
-2026-07-21 01:08:59,224 - INFO -  * Restarting with stat
-2026-07-21 01:08:59,972 - WARNING -  * Debugger is active!
-2026-07-21 01:08:59,973 - INFO -  * Debugger PIN: 101-266-842
-2026-07-21 01:09:12,417 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:5000
-2026-07-21 01:09:12,417 - INFO - [33mPress CTRL+C to quit[0m
-2026-07-21 01:11:39,905 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:5000
-2026-07-21 01:11:39,905 - INFO - [33mPress CTRL+C to quit[0m
-2026-07-21 01:18:05,966 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:5000
-2026-07-21 01:18:05,966 - INFO - [33mPress CTRL+C to quit[0m
-2026-07-21 01:42:51,342 - INFO - User faeghe@test.com registered in 
-2026-07-21 02:15:30,220 - INFO - User faeghe@test.com registered in 
-2026-07-21 02:15:44,534 - INFO - User faeghe@test.com logged in 
-2026-07-21 02:19:49,506 - INFO - User faeghe@test.com logged in 
-2026-07-21 02:22:56,369 - INFO - Note created. note id 1, user id 1
-2026-07-21 02:26:23,205 - INFO - Note created. note id 1, user id 1
-2026-07-21 02:26:34,178 - INFO - Note deleted. note id1, user id1
-2026-07-21 02:28:01,354 - INFO - Note created. note id 1, user id 1
-2026-07-21 02:29:46,773 - INFO - Note updated. note id 1, user id 1
-2026-07-31 16:09:09,564 - INFO - User faeghe@test.com logged in 
-2026-07-31 16:30:29,321 - INFO - User faeghe@test.com logged in 
-2026-07-31 18:02:25,200 - INFO - User faeghe@test.com logged in 
-2026-07-31 19:45:10,751 - INFO - User faeghe@test.com logged in 
-2026-07-31 19:45:48,959 - INFO - User faeghe@test.com logged in 
+2026-08-14 15:21:42,044 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,516 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:42,855 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 
+2026-08-14 15:21:43,199 - INFO - User test@gmail.com logged in 

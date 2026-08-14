@@ -6,19 +6,19 @@ def validater_register(data):
     password=data.get("password")
 
     if not username:
-        return "username is required"
+        return "username is required", 400
     if not email:
-        return "email is required"
+        return "email is required", 400
     if not password:
-        return "password is required"
+        return "password is required", 400
     
     try:
         validate_email(email, check_deliverability=False)
     except EmailNotValidError:
-        return "Invalid email"
+        return "Invalid email", 400
     
     if len(password) < 8:
-        return "password must be at least 8 character"
+        return "password must be at least 8 character", 400
     
 
 def validater_login(data):
@@ -26,7 +26,7 @@ def validater_login(data):
     password=data.get("password")
 
     if not email:
-        return "email is required"
+        return "email is required", 401
     if not password:
-        return "password is required"
+        return "password is required", 401
     return None

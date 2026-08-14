@@ -7,10 +7,13 @@ from app.notes.validators import validater_note, allow_file
 from app.notes.decorators import note_owner_required
 from flask import current_app
 from werkzeug.utils import secure_filename
-import os
+import os 
+from app.auth.decorators import permission_required
 
 @notes_bp.route("/", methods=['POST'])
 @jwt_required()
+@permission_required("create_note")
+
 def create_note():
      user_id=int(get_jwt_identity())
 
@@ -23,12 +26,24 @@ def create_note():
 
 
      file= request.files.get("image")
-     filename=None
-
-     if file and allow_file(filename):
-          filename= secure_filename(file.filename)
+     if not file:
+          return jsonify({"error":"file id required"}), 400
      
-     file.save(os.path.join(current_app.config["UPLOAD_FOLDER", filename]))
+
+     print("FILE:", file)
+     print("FILENAME:", file.filename if file else None)
+     print("ALLOW:", allow_file(file.filename) if file else None)
+     
+
+     
+     filename= secure_filename(file.filename)
+     print("FILENAME:", filename)
+     print("ALLOW:", allow_file(filename))
+
+     if not allow_file(filename):
+          return jsonify({"error":"Invalid file extension"}), 400
+     
+     file.save(os.path.join(current_app.config["UPLOAD_FOLDER"], filename))
      
 
      note=Note(
@@ -48,6 +63,8 @@ def create_note():
 
 @notes_bp.route("/", methods=['GET'])
 @jwt_required()
+@permission_required("read_note")
+
 def get_notes():
 
      user_id=int(get_jwt_identity())
@@ -59,16 +76,30 @@ def get_notes():
      if title:
           query=query.filter(Note.title.ilike(f"%{title}%"))
 
+          
 
-     query= query.order_by(Note.created_at.desc())
+     sort= request.args.get("sort", "created_at")
 
+     if sort == "created_at":
+          query= query.order_by(Note.created_at.asc())
+     elif sort == "-created_at":
+          query=query.order_by(Note.created_at.desc())
 
+     if sort == "title":
+          query= query.order_by(Note.title.asc())
+     elif sort == "-title":
+          query= query.order_by(Note.title.desc())
+
+     if sort == "updated_at":
+          query= query.order_by(Note.updated_at.asc())
+     elif sort == "-updated_at":
+          query= query.order_by(Note.updated_at.desc())
 
 
      page= request.args.get("page", 1, type=int)
      per_page=request.args.get("per_page", 10 , type=int)
 
-     notes=Note.query.filter_by(user_id=user_id).paginate(
+     notes=query.paginate(
           page=page,
           per_page=per_page
      )
@@ -93,6 +124,8 @@ def get_notes():
 
 @notes_bp.route("/<int:note_id>", methods=['GET'])
 @jwt_required()
+@permission_required("create_note")
+
 @note_owner_required
 def get_note(id):
 
@@ -111,20 +144,22 @@ def get_note(id):
 
 @notes_bp.route("/<int:note_id>", methods=['PUT'])
 @jwt_required()
+@permission_required("update_note")
 @note_owner_required
+
 def update_note(note):
 
      user_id=int(get_jwt_identity())
 
-     data=request.get_json()
+     title=request.form.get("title")
+     content=request.form.get("content")
 
-     error=validater_note(data)
+     error=validater_note(title, content)
      if error:
           return jsonify({"error": error})
      
-     note.title=data.get("title", note.title)
-     note.content=data.get("content", note.content)
-
+     note.title= title
+     note.content=content
      db.session.commit()
 
      current_app.logger.info(
@@ -135,8 +170,11 @@ def update_note(note):
 
 @notes_bp.route("/<int:note_id>", methods=['DELETE'])
 @jwt_required()
+@permission_required("delete_note")
 @note_owner_required
 def delete_note(note):
+
+     user_id= int(get_jwt_identity())
 
      
      db.session.delete(note)
